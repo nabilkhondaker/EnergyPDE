@@ -6,6 +6,8 @@ Author: Nabil Khondaker
 Version: 0.1.0  
 Language: Julia ≥ 1.10
 
+📢 **Release Notice:** This repository contains the complete codebase for this project, engineered between *May 28, 2026* and *December 18, 2026*. The work was developed intermittently alongside other research software and has been packaged in full for public viewing and use. It is a research abstraction for spatially distributed energy stress under uncertainty — not an operational market simulator, not a real transmission model, and not a utility planning tool.
+
 ---
 
 ## 1. Project introduction
